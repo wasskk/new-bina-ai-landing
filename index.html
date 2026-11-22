@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BINA AI generates optimized architectural concepts and high-performance building models in minutes.">
+  <title>BINA AI - Generative Architectural Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="BINA AI home">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
+          <path d="M21 2 38 12v18L21 40 4 30V12Z"></path>
+          <path d="M21 2v38M4 12l17 10 17-10M21 22v18"></path>
+        </svg>
+        <span>BINA <b>AI</b></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <a class="button button-primary nav-cta" href="#early-access">Request Early Access</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow glow-one" aria-hidden="true"></div>
+      <div class="hero-glow glow-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> Generative architecture, redefined</div>
+          <h1>Design the future.<br><span>Optimize every axis.</span></h1>
+          <p class="hero-subtitle">Turn site constraints into high-performance spatial systems in minutes. BINA AI explores thousands of design options across energy, cost, daylight, and buildability.</p>
+          <div class="hero-actions">
+            <button class="button button-primary button-large" type="button" data-scroll="#demo">Try Interactive Demo <span aria-hidden="true">↗</span></button>
+            <button class="button button-secondary button-large" type="button" id="watch-workflow">
+              <span class="play-icon" aria-hidden="true">▶</span> Watch Workflow
+            </button>
+          </div>
+          <div class="trust-row" aria-label="Platform highlights">
+            <span><b>10k+</b> options explored</span>
+            <span><b>72%</b> faster concepting</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="AI-generated architectural optimization preview">
+          <div class="visual-toolbar">
+            <div class="window-controls"><i></i><i></i><i></i></div>
+            <span>AI Site Optimization / 04</span>
+            <div class="live-pill"><i></i> LIVE</div>
+          </div>
+          <div class="architecture-stage">
+            <div class="grid-floor" aria-hidden="true"></div>
+            <svg class="building-wireframe" viewBox="0 0 620 410" role="img" aria-label="Interactive architectural wireframe">
+              <defs>
+                <linearGradient id="cyanFill" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#4eeaff" stop-opacity=".24"/>
+                  <stop offset="1" stop-color="#1b64ff" stop-opacity=".03"/>
+                </linearGradient>
+                <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              </defs>
+              <g class="wireframe">
+                <polygon points="92,294 260,212 524,287 356,370" fill="url(#cyanFill)" stroke="#55dcff" stroke-width="2"/>
+                <polygon points="92,294 92,128 260,70 260,212" fill="#0a2a3c" fill-opacity=".58" stroke="#6ee7ff" stroke-width="2"/>
+                <polygon points="260,212 260,70 524,150 524,287" fill="#102d40" fill-opacity=".42" stroke="#40b9ed" stroke-width="2"/>
+                <g stroke="#45bddc" stroke-opacity=".58" stroke-width="1">
+                  <path d="M92 128l168 84 264-62M92 210l168 84 264-62M92 252l168 84M146 102v166M202 83v166M260 112l264 80M260 156l264 80M260 198l264 80"/>
+                  <path d="M146 102l168 82 156-48M202 83l168 82 154-24"/>
+                </g>
+                <g fill="none" stroke="#70efff" stroke-width="2" filter="url(#glow)">
+                  <path d="M260 212 260 70 524 150 524 287"/>
+                  <path d="M92 294 260 212 524 287"/>
+                </g>
+                <g fill="#87efff">
+                  <circle cx="260" cy="212" r="5"/><circle cx="524" cy="287" r="5"/><circle cx="92" cy="294" r="5"/><circle cx="260" cy="70" r="5"/>
+                </g>
+              </g>
+              <g class="sun-rays" stroke="#68e0ff" stroke-width="1.5" stroke-dasharray="5 7" opacity=".7">
+                <path d="M560 40 470 170"/><path d="M590 75 498 180"/><path d="M526 25 450 158"/>
+              </g>
+              <circle cx="567" cy="48" r="22" fill="#52dcff" fill-opacity=".09" stroke="#74e7ff"/>
+              <circle cx="567" cy="48" r="7" fill="#91efff"/>
+            </svg>
+            <div class="score-card">
+              <span>Optimization score</span>
+              <strong><span id="hero-score">94</span><small>/100</small></strong>
+              <div class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="metric-chip daylight"><span>◒</span><div><small>Daylight</small><b>Excellent</b></div></div>
+            <div class="metric-chip energy"><span>ϟ</span><div><small>Energy use</small><b>-38%</b></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Core intelligence</div>
+            <h2>From constraint to<br><span>buildable concept.</span></h2>
+          </div>
+          <p>Every decision, evaluated in real time across the objectives that matter most.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 48 48"><path d="M8 40V8h32v32H8Zm0-16h32M24 8v32M32 8v16M8 32h16"/></svg>
+            </div>
+            <span class="card-number">01</span>
+            <h3>Generative Floor Plan Synthesis</h3>
+            <p>Explore viable plans generated around access, adjacency, circulation, and site constraints.</p>
+            <a href="#demo">Explore capability <span>→</span></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="7"/><path d="M24 5v8M24 35v8M5 24h8M35 24h8M10.6 10.6l5.7 5.7M31.7 31.7l5.7 5.7M37.4 10.6l-5.7 5.7M16.3 31.7l-5.7 5.7"/></svg>
+            </div>
+            <span class="card-number">02</span>
+            <h3>Solar & Thermal Optimization</h3>
+            <p>Balance daylight, heat gain, thermal comfort, and energy demand from the earliest sketch.</p>
+            <a href="#demo">Explore capability <span>→</span></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 48 48"><path d="M24 5 41 15v18L24 43 7 33V15Z"/><path d="m7 15 17 10 17-10M24 25v18M15 10l17 10v18"/></svg>
+            </div>
+            <span class="card-number">03</span>
+            <h3>Automated BIM/CAD Export</h3>
+            <p>Move approved concepts into structured, editable IFC and CAD-ready model outputs.</p>
+            <a href="#demo">Explore capability <span>→</span></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 48 48"><path d="M8 38V10h32v28H8Zm7-7v-8m9 8V16m9 15V21"/><path d="M8 38h32"/></svg>
+            </div>
+            <span class="card-number">04</span>
+            <h3>Real-Time Cost & Material Estimation</h3>
+            <p>Track likely quantities, material tradeoffs, and budget exposure while designs evolve.</p>
+            <a href="#demo">Explore capability <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading centered">
+          <div class="eyebrow">How it works</div>
+          <h2>Three steps. <span>Infinite outcomes.</span></h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="step-number">01</span>
+            <div class="step-line"></div>
+            <div class="step-icon"><svg viewBox="0 0 48 48"><path d="M8 40V16l16-8 16 8v24H8Zm8-24h16M16 16v24m16-24v24M8 28h32"/></svg></div>
+            <h3>Input Site Constraints</h3>
+            <p>Set boundaries, program, massing rules, sustainability targets, and budget.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-number">02</span>
+            <div class="step-line"></div>
+            <div class="step-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="7"/><path d="M24 8v9M24 31v9M8 24h9M31 24h9"/></svg></div>
+            <h3>AI Multi-Objective Optimization</h3>
+            <p>Our engine tests thousands of combinations and surfaces the strongest balanced options.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-number">03</span>
+            <div class="step-line"></div>
+            <div class="step-icon"><svg viewBox="0 0 48 48"><path d="M24 6 40 15v18L24 42 8 33V15Z"/><path d="m8 15 16 9 16-9M24 24v18"/></svg></div>
+            <h3>Export Ready Models</h3>
+            <p>Send selected concepts to your BIM or CAD workflow with geometry intact.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo section" id="demo">
+      <div class="container demo-shell">
+        <div class="demo-copy">
+          <div class="eyebrow">Live optimization lab</div>
+          <h2>Test a design<br><span>in real time.</span></h2>
+          <p>Adjust the priorities and watch BINA AI rebalance the design objective scores.</p>
+
+          <div class="control-list">
+            <label class="range-control" for="area">
+              <div><span>Building Area</span><output id="area-output">12,500 m²</output></div>
+              <input id="area" type="range" min="5000" max="30000" step="500" value="12500">
+            </label>
+            <label class="range-control" for="sunlight">
+              <div><span>Sunlight Priority</span><output id="sunlight-output">75%</output></div>
+              <input id="sunlight" type="range" min="0" max="100" step="1" value="75">
+            </label>
+            <label class="range-control" for="budget">
+              <div><span>Budget Efficiency</span><output id="budget-output">68%</output></div>
+              <input id="budget" type="range" min="0" max="100" step="1" value="68">
+            </label>
+          </div>
+        </div>
+
+        <div class="optimization-panel">
+          <div class="panel-header">
+            <div><span>Scenario A</span><b>Balanced optimum</b></div>
+            <span class="computed"><i></i> Calculated live</span>
+          </div>
+          <div class="score-rings">
+            <div class="ring" id="overall-ring" style="--score:94; --ring-color:#58dfff">
+              <div><strong id="overall-score">94</strong><small>Overall</small></div>
+            </div>
+            <div class="ring small" id="energy-ring" style="--score:88; --ring-color:#69a7ff">
+              <div><strong id="energy-score">88</strong><small>Energy</small></div>
+            </div>
+            <div class="ring small" id="cost-ring" style="--score:82; --ring-color:#9f92ff">
+              <div><strong id="cost-score">82</strong><small>Cost</small></div>
+            </div>
+          </div>
+          <div class="objective-bars">
+            <div><span>Spatial efficiency</span><div><i id="spatial-bar"></i></div><b id="spatial-score">91%</b></div>
+            <div><span>Environmental fit</span><div><i id="environment-bar"></i></div><b id="environment-score">93%</b></div>
+            <div><span>Buildability</span><div><i id="buildability-bar"></i></div><b id="buildability-score">86%</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="use-cases section" id="use-cases">
+      <div class="container use-case-grid">
+        <div class="use-copy">
+          <div class="eyebrow">Built for ambitious teams</div>
+          <h2>One engine.<br><span>Every scale.</span></h2>
+          <p>Use BINA AI from early feasibility through concept validation and model delivery.</p>
+        </div>
+        <div class="use-list">
+          <div><span>01</span><h3>Architecture</h3><p>Concept design and performance-led iteration.</p></div>
+          <div><span>02</span><h3>Engineering</h3><p>Rapid spatial analysis and buildable coordination.</p></div>
+          <div><span>03</span><h3>Development</h3><p>Feasibility, cost scenarios, and value optimization.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="early-access" id="early-access">
+      <div class="container cta-shell" id="pricing">
+        <div class="cta-orb" aria-hidden="true"></div>
+        <div>
+          <div class="eyebrow">Early access</div>
+          <h2>Shape what comes next.</h2>
+          <p>Join design teams using AI to move from site brief to validated concept faster.</p>
+        </div>
+        <form class="waitlist-form" id="waitlist-form">
+          <label class="sr-only" for="email">Work email</label>
+          <input id="email" name="email" type="email" placeholder="Work email address" required>
+          <button class="button button-primary" type="submit">Join the Waitlist <span>→</span></button>
+        </form>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a class="brand" href="#top" aria-label="BINA AI home">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><path d="M21 2 38 12v18L21 40 4 30V12Z"></path><path d="M21 2v38M4 12l17 10 17-10M21 22v18"></path></svg>
+        <span>BINA <b>AI</b></span>
+      </a>
+      <p>Generative intelligence for the built environment.</p>
+      <div class="footer-links">
+        <a href="#features">Platform</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#early-access">Contact</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> BINA AI</p>
+    </div>
+  </footer>
+
+  <dialog class="workflow-dialog" id="workflow-dialog" aria-labelledby="workflow-title">
+    <button class="dialog-close" type="button" aria-label="Close workflow">×</button>
+    <div class="dialog-content">
+      <div class="eyebrow">BINA AI workflow</div>
+      <h2 id="workflow-title">Brief to buildable concept.</h2>
+      <div class="workflow-preview">
+        <div><b>1</b><span>Define</span><small>Constraints</small></div>
+        <i>→</i>
+        <div><b>2</b><span>Optimize</span><small>10k+ options</small></div>
+        <i>→</i>
+        <div><b>3</b><span>Export</span><small>BIM / CAD</small></div>
+      </div>
+      <button class="button button-primary" type="button" data-scroll="#demo">Try it yourself</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
